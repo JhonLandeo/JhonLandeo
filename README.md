@@ -2,7 +2,7 @@
 
 **Tech lead & Full Stack developer** — Lima, Perú
 
-I build web applications for financial systems and electronic invoicing, and I look after the database layer they run on: Laravel, Vue 3 and PostgreSQL. Currently tech lead at Lumeria (architecture, development standards and daily technical operations) and DBA.
+I build web applications for financial systems and electronic invoicing, and I look after the database layer they run on: Laravel, Vue 3 and PostgreSQL. Currently tech lead at Lumeria (architecture, development standards and daily technical operations) and DBA. Open to conversations about **Senior Backend / Tech Lead** roles — Lima or remote.
 
 ## What I'm building in public
 
